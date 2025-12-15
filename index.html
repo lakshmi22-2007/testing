@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AmpLuxe Energy Solutions LLP- Solar & Renewable Energy</title>
+    <link rel="icon" type="image/jpeg" href="logo am.jpeg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Sample site-wide stylesheet (design system tokens + components) -->
+    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="AmpLuxe Energy Solutions — Professional solar and electrical services in Chennai. Custom solar installations, wiring, maintenance and energy consultancy.">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- small utility styles for hero and buttons -->
+    <style>
+        /* Root & layout fixes: ensure page root matches footer so any extra scroll area is not white */
+        *, *::before, *::after { box-sizing: border-box; }
+        html { height: 100%; min-height: 100%; background-color: #355a55; overflow-x: hidden; }
+        body { min-height: 100%; margin: 0; background-color: #355a55; display: flex; flex-direction: column; }
+
+        .hero {
+            background-image:
+                linear-gradient(90deg, rgba(0,0,0,0.75) 28%, rgba(0,0,0,0.35) 60%),
+                url('image.png');
+            background-size: cover;
+            background-position: center;
+        }
+        .btn {
+            @apply inline-flex items-center justify-center rounded-full font-semibold transition-all;
+        }
+        /* improved readable counters on dark hero */
+        .counter { font-variant-numeric: tabular-nums; }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'pale-steel': '#d4dae6',
+                        'pale-steel-dark': '#b8c2d4',
+                        'pale-steel-light': '#e8ecf2',
+                        'primary': '#d4dae6',
+                        'secondary': '#64748b',
+                        'accent': '#475569',
+                        'dark': '#1e293b',
+                        'light': '#f8fafc',
+                        'highlight': '#e4bd5a',
+                        'fon': '#258c77',
+                        'son' :'#ebfa9e'
+                    },
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-inter bg-light text-dark overflow-x-hidden">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white border-b border-pale-steel/30 z-50" id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                                        <div>
+                        <span class="text-xl font-bold text-dark">AmpLuxe</span>
+                        <p class="text-xs text-secondary -mt-1">Energy Solutions LLP</p>
+                    </div>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center space-x-10">
+                    <a href="index.html" class="text-dark hover:text-accent font-semibold group">
+                        <span class="relative inline-block">
+                            HOME
+                            <span class="absolute -bottom-1 left-0 w-full h-0.5 bg-fon rounded-full"></span>
+                        </span>
+                    </a>
+                    <a href="about.html" class="text-secondary hover:text-accent font-semibold group">
+                        <span class="relative inline-block">
+                            ABOUT US
+                            <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-fon rounded-full group-hover:w-full transition-all duration-300"></span>
+                        </span>
+                    </a>
+                    
+                    <!-- Services Dropdown -->
+                    <div class="relative">
+                        <button id="services-dropdown-btn" class="flex items-center space-x-2 text-secondary hover:text-accent font-semibold">
+                                <span class="relative inline-block">SERVICES
+                                    <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-fon rounded-full group-hover:w-full transition-all duration-300"></span>
+                                </span>
+                                <i id="services-dropdown-icon" class="fas fa-chevron-down text-xs transition-transform duration-200"></i>
+                        </button>
+                        
+                        <!-- Dropdown Menu -->
+                        <div id="services-dropdown-menu" class="absolute top-full left-0 mt-4 w-80 bg-white rounded-2xl shadow-2xl border border-pale-steel/30 opacity-0 invisible transform scale-95 transition-all duration-200 z-50">
+                            <div class="p-3">
+                                <a href="service-electrical-wiring.html" class="flex items-center space-x-4 px-4 py-3 text-dark hover:bg-pale-steel-light rounded-xl group/item transition-colors duration-200">
+                                    <i class="fas fa-plug text-pale-steel-dark"></i>
+                                    <span class="group-hover/item:text-accent">Electrical Wiring Services</span>
+                                </a>
+                                <a href="service-solar-installation.html" class="flex items-center space-x-4 px-4 py-3 text-dark hover:bg-pale-steel-light rounded-xl group/item transition-colors duration-200">
+                                    <i class="fas fa-solar-panel text-pale-steel-dark"></i>
+                                    <span class="group-hover/item:text-accent">Solar Panel Systems Installation</span>
+                                </a>
+                                
+                                <a href="service-electrical-connection.html" class="flex items-center space-x-4 px-4 py-3 text-dark hover:bg-pale-steel-light rounded-xl group/item transition-colors duration-200">
+                                    <i class="fas fa-home text-pale-steel-dark"></i>
+                                    <span class="group-hover/item:text-accent">New Electrical Connection Support</span>
+                                </a>
+                                <a href="service-maintenance.html" class="flex items-center space-x-4 px-4 py-3 text-dark hover:bg-pale-steel-light rounded-xl group/item transition-colors duration-200">
+                                    <i class="fas fa-tools text-pale-steel-dark"></i>
+                                    <span class="group-hover/item:text-accent">Maintenance Works</span>
+                                </a>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="contact.html" class="text-secondary hover:text-accent font-semibold group">
+                        <span class="relative inline-block">
+                            CONTACT
+                            <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-fon rounded-full group-hover:w-full transition-all duration-300"></span>
+                        </span>
+                    </a>
+                </div>
+                
+                <!-- CTA Button -->
+                <div class="hidden lg:block">
+                    <a href="contact.html" class="bg-fon text-white px-6 py-2 rounded-full font-semibold hover:shadow-lg flex items-center space-x-2" aria-label="Get a quote">
+                        <span>Get A Quote</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <div class="lg:hidden">
+                    <button id="mobile-menu-btn" class="text-dark p-2 rounded-lg hover:bg-pale-steel-light" aria-expanded="false" aria-controls="mobile-menu">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-pale-steel/30">
+            <div class="px-4 py-6 space-y-4">
+                <a href="index.html" class="block px-4 py-2 text-dark font-semibold rounded-lg">HOME</a>
+                <a href="about.html" class="block px-4 py-2 text-secondary hover:text-accent hover:bg-pale-steel-light rounded-lg">ABOUT US</a>
+                
+                <!-- Mobile Services Dropdown -->
+                <div class="space-y-2">
+                    <button id="mobile-services-btn" class="flex items-center justify-between w-full px-4 py-2 text-secondary hover:text-accent hover:bg-pale-steel-light rounded-lg">
+                        <span>SERVICES</span>
+                        <i id="mobile-services-icon" class="fas fa-chevron-down text-xs transition-transform duration-200"></i>
+                    </button>
+                    <div id="mobile-services-menu" class="hidden bg-pale-steel-light rounded-lg ml-4 mr-2">
+                        <a href="service-electrical-wiring.html" class="block px-4 py-2 text-sm text-secondary hover:text-accent">Electrical Wiring</a>
+                        <a href="service-solar-installation.html" class="block px-4 py-2 text-sm text-secondary hover:text-accent">Solar Panel Installation</a>
+                        
+                        
+                        <a href="service-electrical-connection.html" class="block px-4 py-2 text-sm text-secondary hover:text-accent">Electrical Connection</a>
+                        <a href="service-maintenance.html" class="block px-4 py-2 text-sm text-secondary hover:text-accent">Maintenance Works</a>
+                    </div>
+                </div>
+                
+                <a href="contact.html" class="block px-4 py-2 text-secondary hover:text-accent hover:bg-pale-steel-light rounded-lg">CONTACT</a>
+                <a href="contact.html" class="block mx-4 mt-6 bg-fon text-white px-6 py-3 rounded-full text-center font-semibold">Get A Quote</a>
+            </div>
+        </div>
+    </nav>
+</html>
